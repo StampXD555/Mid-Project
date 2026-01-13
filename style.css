@@ -1,0 +1,167 @@
+:root {
+  --bg-main: #fdf8e7;
+  --bg-card: #ffffff;
+  --accent-main: #6b9071;
+  --accent-soft: #9bbfa8;
+  --text-main: #2f3e34;
+  --text-sub: #6b7280;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg-main);
+  font-family: 'Inter', sans-serif;
+  color: var(--text-main);
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 8%;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+}
+
+.navbar nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: var(--text-main);
+  font-size: 14px;
+}
+
+.navbar nav a.active {
+  border-bottom: 2px solid var(--accent-main);
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  padding: 80px 8%;
+}
+
+.hero-img {
+  background: #fffbe8;
+  padding: 30px;
+  border-radius: 30px;
+}
+
+.hero-img img {
+  width: 320px;
+  border-radius: 20px;
+}
+
+.hero-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+}
+
+.hero-text h1 span {
+  color: var(--accent-main);
+}
+
+.hero-text h3 {
+  margin: 12px 0 20px;
+  color: var(--accent-soft);
+}
+
+.hero-text p {
+  max-width: 520px;
+  line-height: 1.8;
+  color: var(--text-sub);
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  background: var(--accent-main);
+  color: white;
+  cursor: pointer;
+}
+
+/* Section */
+.section {
+  padding: 100px 8%;
+  text-align: center;
+}
+
+.section.alt {
+  background: #fffdf4;
+}
+
+.section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+}
+
+.underline {
+  width: 60px;
+  height: 3px;
+  background: var(--accent-main);
+  margin: 16px auto 50px;
+}
+
+/* Cards */
+.skill-grid,
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: var(--bg-card);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.card p {
+  color: var(--text-sub);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Education */
+.timeline {
+  max-width: 700px;
+  margin: 60px auto 0;
+  text-align: left;
+}
+
+.timeline-item {
+  margin-bottom: 40px;
+}
+
+.timeline-item span {
+  color: var(--accent-soft);
+  font-size: 13px;
+}
+
+.timeline-item .sub {
+  color: var(--text-sub);
+  font-size: 14px;
+}
+
+/* Contact */
+.contact-box {
+  margin-top: 40px;
+  line-height: 2;
+}
+
+.contact-box span {
+  color: var(--accent-main);
+}
